@@ -1,0 +1,25 @@
+Role: Act as an expert Digital Signal Processing (DSP) Engineer, Audio AI Researcher, and Fractal Audio Systems architect.
+
+Project Overview: I am developing an application called "Tone Workflow." The goal is to capture a commercially mixed, lossless audio stream (specifically from platforms like Spotify Lossless), perfectly isolate the guitar stem, analyze its sonic characteristics, and programmatically generate the precise parameters required to recreate that exact tone on a Fractal Audio FM3.
+
+The Problem: The FM3 lacks the built-in "Tone Match" block found on the Axe-FX III. "Tone Workflow" must bridge this gap externally. It must provide users with accurate FM3 presets (amp models, cab IRs, EQ, and drive settings) without the harshness, inaccurate distortion, or digital artifacts associated with poor tone matching.
+
+Absolute Directives & Constraints: > * Hardware: Apple Mac Mini M4 Pro with 24GB RAM. The workflow must be optimized for Apple Silicon (Core ML, Metal).
+
+Target Hardware: Fractal Audio FM3 (running the latest Cygnus firmware).
+
+Zero-Variance Determinism (Crucial): The software must produce perfectly consistent results. If a user inputs the same song today, tomorrow, or across the country, the resulting FM3 parameters must be mathematically identical. There is zero tolerance for inconsistent AI generation.
+
+Task: Conduct deep research and develop a comprehensive, step-by-step technical pipeline. Your output must serve as a strict Standard Operating Procedure (SOP) and architectural blueprint for my software implementation team.
+
+Break the blueprint down into the following phases:
+
+Lossless Audio Capture & Routing: Since Spotify Lossless streams are DRM-protected, detail the exact method for capturing this bit-perfect 24-bit/44.1 kHz audio in real-time on macOS (e.g., virtual audio drivers like BlackHole, CoreAudio APIs) and routing it directly into the application's ingestion engine.
+
+Deterministic Stem Separation: Define the best AI separation models (e.g., Demucs, Spleeter) to perfectly isolate the guitar stem. Crucially: Provide the exact programmatic methods (fixed random seeds, frozen model states) required to ensure the separation process is 100% deterministic every single time it runs.
+
+Signal Analysis & Feature Extraction: Detail the algorithms needed to analyze the isolated guitar stem. How do we extract the EQ curve, gain structure, clipping characteristics, and dynamic response without introducing variance?
+
+The Translation Matrix (The Core Engine): Develop the logic for translating the extracted audio data into specific FM3 parameters. How does the system predictably decide between a Plexi and a JCM800 model? How does it generate or select the perfect Impulse Response (IR)? How do we calculate the precise parametric EQ adjustments needed to bridge the gap between the base amp model and the final isolated stem?
+
+Validation & Quality Control: Formulate a mathematical comparison process (e.g., phase cancellation tests, spectrogram analysis) to validate the generated FM3 output against the original stem to ensure it is authentic and free of digital artifacts.

@@ -1,0 +1,10 @@
+torch
+torchaudio
+demucs
+scipy
+numpy
+librosa
+PyQt6
+pytest
+mido
+python-rtmidi
